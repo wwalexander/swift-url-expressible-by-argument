@@ -1,2 +1,8 @@
-// The Swift Programming Language
-// https://docs.swift.org/swift-book
+import ArgumentParser
+import Foundation
+
+extension URL: @retroactive ExpressibleByArgument {
+    public init(argument: String) {
+        self.init(filePath: argument)
+    }
+}
